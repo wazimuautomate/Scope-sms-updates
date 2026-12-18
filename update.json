@@ -1,9 +1,9 @@
 {
-  "versionCode": 30,
-  "versionName": "1.14.0",
-  "apkUrl": "https://github.com/wazimuautomate/Scope-sms-updates/releases/download/v1.14.0/scope-sms-release-v1.14.0.apk",
-  "sha256": "cf872acdfc93144a5f50f31681964282c6d68660c4556e1f787abc545eb02321",
-  "releaseNotes": "Merge: detailed screen saver (v1.14.0)",
+  "versionCode": 31,
+  "versionName": "1.14.1",
+  "apkUrl": "https://github.com/wazimuautomate/Scope-sms-updates/releases/download/v1.14.1/scope-sms-release-v1.14.1.apk",
+  "sha256": "c69110e3571562c8b5d0ce09dd8a2cf71f3cb9d3055f9a09364624a733d1ae21",
+  "releaseNotes": "Merge: screen saver fills any screen (v1.14.1)",
   "required": false,
   "minimumSupportedVersionCode": 1
 }
